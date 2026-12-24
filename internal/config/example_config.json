@@ -1,0 +1,8 @@
+{
+  "listen_addr": ":8000",
+  "strategy": "least-connection",
+  "backends": [
+    { "url": "http://localhost:8081", "weight": 1 },
+    { "url": "http://localhost:8082", "weight": 2 }
+  ]
+}
